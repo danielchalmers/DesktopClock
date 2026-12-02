@@ -3,6 +3,7 @@ using System.ComponentModel;
 using System.Globalization;
 using System.IO;
 using System.Runtime.InteropServices;
+using System.Windows;
 using System.Windows.Media;
 using System.Windows.Threading;
 using DesktopClock.Utilities;
@@ -181,6 +182,15 @@ public sealed class Settings : INotifyPropertyChanged
     /// Heavier weights usually stand out more from a distance, while lighter ones can feel less intrusive.
     /// </remarks>
     public string FontWeight { get; set; } = "Normal";
+
+    /// <summary>
+    /// Horizontal alignment of the lines of the clock text.
+    /// </summary>
+    /// <remarks>
+    /// Use this to center or right-align shorter lines, like a countdown under a longer title.
+    /// It only shows when the text has more than one line, because a single line is exactly as wide as the clock.
+    /// </remarks>
+    public TextAlignment TextAlignment { get; set; } = TextAlignment.Left;
 
     /// <summary>
     /// Fill color of the clock text.
