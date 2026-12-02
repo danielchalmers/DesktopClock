@@ -366,6 +366,21 @@ Ekstrak atau salin aplikasi ke folder lain terlebih dahulu, lalu jalankan dari s
   <data name="FontWeightExtraBlack" xml:space="preserve">
     <value>Paling tebal</value>
   </data>
+  <data name="TextAlignment" xml:space="preserve">
+    <value>Perataan teks</value>
+  </data>
+  <data name="TextAlignmentDescription" xml:space="preserve">
+    <value>Ratakan setiap baris saat teks memiliki lebih dari satu baris.</value>
+  </data>
+  <data name="TextAlignmentLeft" xml:space="preserve">
+    <value>Kiri</value>
+  </data>
+  <data name="TextAlignmentCenter" xml:space="preserve">
+    <value>Tengah</value>
+  </data>
+  <data name="TextAlignmentRight" xml:space="preserve">
+    <value>Kanan</value>
+  </data>
   <data name="TextColor" xml:space="preserve">
     <value>Warna teks</value>
   </data>

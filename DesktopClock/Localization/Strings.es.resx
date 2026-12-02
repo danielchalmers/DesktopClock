@@ -366,6 +366,21 @@ Extráela o cópiala primero a otra carpeta y ejecútala desde allí.</value>
   <data name="FontWeightExtraBlack" xml:space="preserve">
     <value>Extranegra</value>
   </data>
+  <data name="TextAlignment" xml:space="preserve">
+    <value>Alineación del texto</value>
+  </data>
+  <data name="TextAlignmentDescription" xml:space="preserve">
+    <value>Alinea cada línea cuando el texto tiene varias líneas.</value>
+  </data>
+  <data name="TextAlignmentLeft" xml:space="preserve">
+    <value>Izquierda</value>
+  </data>
+  <data name="TextAlignmentCenter" xml:space="preserve">
+    <value>Centro</value>
+  </data>
+  <data name="TextAlignmentRight" xml:space="preserve">
+    <value>Derecha</value>
+  </data>
   <data name="TextColor" xml:space="preserve">
     <value>Color del texto</value>
   </data>

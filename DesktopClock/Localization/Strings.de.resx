@@ -366,6 +366,21 @@ Bitte die App zuerst in einen anderen Ordner entpacken oder kopieren und dort st
   <data name="FontWeightExtraBlack" xml:space="preserve">
     <value>Extraschwarz</value>
   </data>
+  <data name="TextAlignment" xml:space="preserve">
+    <value>Textausrichtung</value>
+  </data>
+  <data name="TextAlignmentDescription" xml:space="preserve">
+    <value>Jede Zeile ausrichten, wenn der Text mehrere Zeilen hat.</value>
+  </data>
+  <data name="TextAlignmentLeft" xml:space="preserve">
+    <value>Links</value>
+  </data>
+  <data name="TextAlignmentCenter" xml:space="preserve">
+    <value>Zentriert</value>
+  </data>
+  <data name="TextAlignmentRight" xml:space="preserve">
+    <value>Rechts</value>
+  </data>
   <data name="TextColor" xml:space="preserve">
     <value>Textfarbe</value>
   </data>
