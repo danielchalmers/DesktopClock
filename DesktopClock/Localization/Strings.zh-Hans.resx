@@ -366,6 +366,21 @@
   <data name="FontWeightExtraBlack" xml:space="preserve">
     <value>极粗</value>
   </data>
+  <data name="TextAlignment" xml:space="preserve">
+    <value>文本对齐</value>
+  </data>
+  <data name="TextAlignmentDescription" xml:space="preserve">
+    <value>文本有多行时，设置各行的对齐方式。</value>
+  </data>
+  <data name="TextAlignmentLeft" xml:space="preserve">
+    <value>靠左</value>
+  </data>
+  <data name="TextAlignmentCenter" xml:space="preserve">
+    <value>居中</value>
+  </data>
+  <data name="TextAlignmentRight" xml:space="preserve">
+    <value>靠右</value>
+  </data>
   <data name="TextColor" xml:space="preserve">
     <value>文字颜色</value>
   </data>

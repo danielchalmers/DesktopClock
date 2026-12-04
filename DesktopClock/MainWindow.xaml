@@ -139,6 +139,7 @@
             </Border.Background>
 
             <local:OutlinedTextBlock Text="{Binding CurrentTimeOrCountdownString}"
+                                     TextAlignment="{Binding TextAlignment, Source={x:Static p:Settings.Default}, Mode=OneWay}"
                                      StrokeThickness="{Binding OutlineThickness, Source={x:Static p:Settings.Default}, Mode=OneWay}"
                                      TextWrapping="Wrap">
 

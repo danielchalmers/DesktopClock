@@ -366,6 +366,21 @@ Extraia ou copie o aplicativo para outra pasta primeiro e execute-o de lá.</val
   <data name="FontWeightExtraBlack" xml:space="preserve">
     <value>Extrapesado</value>
   </data>
+  <data name="TextAlignment" xml:space="preserve">
+    <value>Alinhamento do texto</value>
+  </data>
+  <data name="TextAlignmentDescription" xml:space="preserve">
+    <value>Alinhe cada linha quando o texto tiver mais de uma linha.</value>
+  </data>
+  <data name="TextAlignmentLeft" xml:space="preserve">
+    <value>À esquerda</value>
+  </data>
+  <data name="TextAlignmentCenter" xml:space="preserve">
+    <value>Centralizado</value>
+  </data>
+  <data name="TextAlignmentRight" xml:space="preserve">
+    <value>À direita</value>
+  </data>
   <data name="TextColor" xml:space="preserve">
     <value>Cor do texto</value>
   </data>

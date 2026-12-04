@@ -366,6 +366,21 @@
   <data name="FontWeightExtraBlack" xml:space="preserve">
     <value>エクストラブラック</value>
   </data>
+  <data name="TextAlignment" xml:space="preserve">
+    <value>テキストの配置</value>
+  </data>
+  <data name="TextAlignmentDescription" xml:space="preserve">
+    <value>テキストが複数行のとき、各行をそろえる位置を選択します。</value>
+  </data>
+  <data name="TextAlignmentLeft" xml:space="preserve">
+    <value>左</value>
+  </data>
+  <data name="TextAlignmentCenter" xml:space="preserve">
+    <value>中央</value>
+  </data>
+  <data name="TextAlignmentRight" xml:space="preserve">
+    <value>右</value>
+  </data>
   <data name="TextColor" xml:space="preserve">
     <value>テキストの色</value>
   </data>

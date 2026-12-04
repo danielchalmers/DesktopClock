@@ -5,6 +5,7 @@ using System.Linq;
 using System.Reflection;
 using System.Security.AccessControl;
 using System.Security.Principal;
+using System.Windows;
 using System.Windows.Media;
 using System.Windows.Threading;
 using DesktopClock.Properties;
@@ -57,6 +58,7 @@ public class SettingsPersistenceTests
         original.TextColor = Color.FromArgb(0xFF, 0x12, 0x34, 0x56);
         original.OuterColor = Color.FromRgb(0xAB, 0xCD, 0xEF);
         original.BackgroundImageStretch = Stretch.UniformToFill;
+        original.TextAlignment = TextAlignment.Center;
         original.WavFileInterval = new TimeSpan(1, 15, 0);
         original.CountdownTo = new DateTime(2027, 3, 14, 9, 26, 53);
 
@@ -68,6 +70,7 @@ public class SettingsPersistenceTests
         Assert.Equal(original.TextColor, loaded.TextColor);
         Assert.Equal(original.OuterColor, loaded.OuterColor);
         Assert.Equal(original.BackgroundImageStretch, loaded.BackgroundImageStretch);
+        Assert.Equal(original.TextAlignment, loaded.TextAlignment);
         Assert.Equal(original.WavFileInterval, loaded.WavFileInterval);
         Assert.Equal(original.CountdownTo, loaded.CountdownTo);
 

@@ -366,6 +366,21 @@ Pak de app eerst uit of kopieer hem naar een andere map en start hem daarvandaan
   <data name="FontWeightExtraBlack" xml:space="preserve">
     <value>Extra zwart</value>
   </data>
+  <data name="TextAlignment" xml:space="preserve">
+    <value>Tekstuitlijning</value>
+  </data>
+  <data name="TextAlignmentDescription" xml:space="preserve">
+    <value>Lijn elke regel uit wanneer de tekst meerdere regels heeft.</value>
+  </data>
+  <data name="TextAlignmentLeft" xml:space="preserve">
+    <value>Links</value>
+  </data>
+  <data name="TextAlignmentCenter" xml:space="preserve">
+    <value>Gecentreerd</value>
+  </data>
+  <data name="TextAlignmentRight" xml:space="preserve">
+    <value>Rechts</value>
+  </data>
   <data name="TextColor" xml:space="preserve">
     <value>Tekstkleur</value>
   </data>
