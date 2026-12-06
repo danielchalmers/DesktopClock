@@ -316,6 +316,17 @@
                                Margin="0,0,0,16"
                                Style="{StaticResource DescriptionTextBlock}" />
 
+                    <TextBlock Text="{local:Loc TextAlignment}"
+                               Style="{StaticResource LabelTextBlock}" />
+                    <ComboBox ItemsSource="{Binding TextAlignments}"
+                              AutomationProperties.Name="{local:Loc TextAlignment}"
+                              SelectedValue="{Binding Settings.TextAlignment, Mode=TwoWay}"
+                              SelectedValuePath="Value"
+                              DisplayMemberPath="Name" />
+                    <TextBlock Text="{local:Loc TextAlignmentDescription}"
+                               Margin="0,0,0,16"
+                               Style="{StaticResource DescriptionTextBlock}" />
+
                     <TextBlock Text="{local:Loc TextColor}"
                                Style="{StaticResource LabelTextBlock}" />
                     <Grid>

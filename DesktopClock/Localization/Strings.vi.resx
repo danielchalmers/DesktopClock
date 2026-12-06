@@ -366,6 +366,21 @@ Hãy giải nén hoặc sao chép ứng dụng vào thư mục khác trước, r
   <data name="FontWeightExtraBlack" xml:space="preserve">
     <value>Cực đậm</value>
   </data>
+  <data name="TextAlignment" xml:space="preserve">
+    <value>Căn lề văn bản</value>
+  </data>
+  <data name="TextAlignmentDescription" xml:space="preserve">
+    <value>Căn từng dòng khi văn bản có nhiều dòng.</value>
+  </data>
+  <data name="TextAlignmentLeft" xml:space="preserve">
+    <value>Trái</value>
+  </data>
+  <data name="TextAlignmentCenter" xml:space="preserve">
+    <value>Giữa</value>
+  </data>
+  <data name="TextAlignmentRight" xml:space="preserve">
+    <value>Phải</value>
+  </data>
   <data name="TextColor" xml:space="preserve">
     <value>Màu chữ</value>
   </data>

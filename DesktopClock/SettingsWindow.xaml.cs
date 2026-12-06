@@ -384,6 +384,12 @@ public sealed class SettingsWindowViewModel : INotifyPropertyChanged
             new("Black", Loc.Get("FontWeightBlack")),
             new("ExtraBlack", Loc.Get("FontWeightExtraBlack")),
         ];
+        TextAlignments =
+        [
+            new(TextAlignment.Left, Loc.Get("TextAlignmentLeft")),
+            new(TextAlignment.Center, Loc.Get("TextAlignmentCenter")),
+            new(TextAlignment.Right, Loc.Get("TextAlignmentRight")),
+        ];
         ImageStretches =
         [
             new(Stretch.None, Loc.Get("ImageFitNone")),
@@ -437,6 +443,11 @@ public sealed class SettingsWindowViewModel : INotifyPropertyChanged
     /// All available font weights.
     /// </summary>
     public IList<SettingOption> FontWeights { get; }
+
+    /// <summary>
+    /// The ways to line up the lines of multiline clock text.
+    /// </summary>
+    public IList<SettingOption> TextAlignments { get; }
 
     /// <summary>
     /// All available stretch options for background images.

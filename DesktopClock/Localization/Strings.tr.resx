@@ -366,6 +366,21 @@ Sorun devam ederse bu bağlantıdan bildirin.</value>
   <data name="FontWeightExtraBlack" xml:space="preserve">
     <value>Ekstra ağır</value>
   </data>
+  <data name="TextAlignment" xml:space="preserve">
+    <value>Metin hizalaması</value>
+  </data>
+  <data name="TextAlignmentDescription" xml:space="preserve">
+    <value>Metin birden fazla satırdan oluştuğunda her satırı hizalayın.</value>
+  </data>
+  <data name="TextAlignmentLeft" xml:space="preserve">
+    <value>Sol</value>
+  </data>
+  <data name="TextAlignmentCenter" xml:space="preserve">
+    <value>Orta</value>
+  </data>
+  <data name="TextAlignmentRight" xml:space="preserve">
+    <value>Sağ</value>
+  </data>
   <data name="TextColor" xml:space="preserve">
     <value>Metin rengi</value>
   </data>

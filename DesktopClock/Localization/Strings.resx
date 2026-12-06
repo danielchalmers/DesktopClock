@@ -430,6 +430,25 @@ Extract or copy it to another folder first, then run it from there.</value>
     <value>Extra black</value>
     <comment>Font weight option: the heaviest, not the color.</comment>
   </data>
+  <data name="TextAlignment" xml:space="preserve">
+    <value>Text alignment</value>
+    <comment>Setting for how the lines of the clock text line up. Not the same as AlignRight, which keeps the window's right edge in place.</comment>
+  </data>
+  <data name="TextAlignmentDescription" xml:space="preserve">
+    <value>Align each line when the text has more than one line.</value>
+  </data>
+  <data name="TextAlignmentLeft" xml:space="preserve">
+    <value>Left</value>
+    <comment>Text alignment option. Keep these three short and different from AlignRight, which moves the window instead.</comment>
+  </data>
+  <data name="TextAlignmentCenter" xml:space="preserve">
+    <value>Center</value>
+    <comment>Text alignment option.</comment>
+  </data>
+  <data name="TextAlignmentRight" xml:space="preserve">
+    <value>Right</value>
+    <comment>Text alignment option.</comment>
+  </data>
   <data name="TextColor" xml:space="preserve">
     <value>Text color</value>
   </data>
