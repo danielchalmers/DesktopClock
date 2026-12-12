@@ -416,7 +416,7 @@ public partial class MainWindow : Window, INotifyPropertyChanged
     }
 
     /// <summary>
-    /// Puts the clock back above the taskbar, which buries it whenever the shell raises itself.
+    /// Puts the clock back above the taskbar, which buries it whenever the shell raises itself, and back on top if it ended up below an ordinary window.
     /// </summary>
     /// <remarks>
     /// Checking every second rather than reacting to a foreground event is deliberate: the shell also raises itself without changing the foreground, as an auto-hide taskbar does, and reasserting mid-switch gets undone anyway.
